@@ -1,0 +1,8 @@
+name = "tint"
+compatibility_date = "2026-12-24"
+pages_build_output_dir = ".vercel/output/static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tint"
+database_id = "3c1f0d26-7726-4e34-894b-f9d520aa1cba"
